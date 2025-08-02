@@ -1,0 +1,39 @@
+2025-08-01 15:53:42 INFO  CabBookingTest:49 - Testing email: amritaaexample.com
+2025-08-01 15:53:45 INFO  CabBookingTest:56 - message: Please enter a valid Email id.
+2025-08-01 15:53:45 INFO  CabBookingTest:58 - email ID: amritaaexample.com
+2025-08-01 15:53:45 INFO  CabBookingTest:49 - Testing email: anita.sharmadomain@.com
+2025-08-01 15:53:48 INFO  CabBookingTest:56 - message: Please enter a valid Email id.
+2025-08-01 15:53:48 INFO  CabBookingTest:58 - email ID: anita.sharmadomain@.com
+2025-08-01 15:53:48 INFO  CabBookingTest:49 - Testing email: rahulvsample.@
+2025-08-01 15:53:50 INFO  CabBookingTest:56 - message: Please enter a valid Email id.
+2025-08-01 15:53:50 INFO  CabBookingTest:58 - email ID: rahulvsample.@
+2025-08-01 15:53:50 INFO  CabBookingTest:49 - Testing email: priyadesai@gmail.com
+2025-08-01 15:53:53 INFO  CabBookingTest:56 - message: Valid on
+Flights, Hotels and Holidays Transactions only
+2025-08-01 15:53:53 INFO  CabBookingTest:58 - email ID: priyadesai@gmail.com
+2025-08-01 15:53:53 INFO  CabBookingTest:49 - Testing email: nehagmail.com
+2025-08-01 15:53:56 INFO  CabBookingTest:56 - message: Please enter a valid Email id.
+2025-08-01 15:53:56 INFO  CabBookingTest:58 - email ID: nehagmail.com
+2025-08-01 15:53:56 INFO  CabBookingTest:77 - ***** Starting testHotelAdultCount *****
+2025-08-01 15:53:58 INFO  CabBookingTest:88 - Adults: 40
+2025-08-01 15:55:43 INFO  CabBookingTest:18 - ***** Starting testCabFare *****
+2025-08-01 15:56:06 INFO  CabBookingTest:23 - Cab booking executed
+2025-08-01 15:56:06 INFO  CabBookingTest:31 - ***** Starting testInvalidEmailGiftCard *****
+2025-08-01 15:56:12 INFO  CabBookingTest:49 - Testing email: amritaaexample.com
+2025-08-01 15:56:15 INFO  CabBookingTest:56 - message: Please enter a valid Email id.
+2025-08-01 15:56:15 INFO  CabBookingTest:58 - email ID: amritaaexample.com
+2025-08-01 15:56:15 INFO  CabBookingTest:49 - Testing email: anita.sharmadomain@.com
+2025-08-01 15:56:17 INFO  CabBookingTest:56 - message: Please enter a valid Email id.
+2025-08-01 15:56:17 INFO  CabBookingTest:58 - email ID: anita.sharmadomain@.com
+2025-08-01 15:56:17 INFO  CabBookingTest:49 - Testing email: rahulvsample.@
+2025-08-01 15:56:20 INFO  CabBookingTest:56 - message: Please enter a valid Email id.
+2025-08-01 15:56:20 INFO  CabBookingTest:58 - email ID: rahulvsample.@
+2025-08-01 15:56:20 INFO  CabBookingTest:49 - Testing email: priyadesai@gmail.com
+2025-08-01 15:56:23 INFO  CabBookingTest:56 - message: Valid on
+Flights, Hotels and Holidays Transactions only
+2025-08-01 15:56:23 INFO  CabBookingTest:58 - email ID: priyadesai@gmail.com
+2025-08-01 15:56:23 INFO  CabBookingTest:49 - Testing email: nehagmail.com
+2025-08-01 15:56:25 INFO  CabBookingTest:56 - message: Please enter a valid Email id.
+2025-08-01 15:56:25 INFO  CabBookingTest:58 - email ID: nehagmail.com
+2025-08-01 15:56:25 INFO  CabBookingTest:77 - ***** Starting testHotelAdultCount *****
+2025-08-01 15:56:27 INFO  CabBookingTest:88 - Adults: 40

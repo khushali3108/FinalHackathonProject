@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [MakeMyTrip Automation Suite]">
+  <test thread-count="5" name="Travel Tests(failed)">
+    <classes>
+      <class name="testCases.CabBookingTest">
+        <methods>
+          <include name="teardown"/>
+          <include name="testCabFare"/>
+          <include name="setup"/>
+          <include name="testHotelAdultCount"/>
+        </methods>
+      </class> <!-- testCases.CabBookingTest -->
+    </classes>
+  </test> <!-- Travel Tests(failed) -->
+</suite> <!-- Failed suite [MakeMyTrip Automation Suite] -->

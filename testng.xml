@@ -1,0 +1,9 @@
+<suite name="MakeMyTrip Automation Suite">
+<!-- 	<listeners> -->
+<!-- 		<listener class-name="utilities.Extent"/> -->
+<!-- 	</listeners> -->
+    <test name="Travel Tests"><classes>
+        	<class name="testCases.CabBookingTest"/>
+        </classes>
+    </test>
+</suite>
